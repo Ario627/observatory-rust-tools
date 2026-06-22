@@ -1,4 +1,4 @@
-#[allow(unused)]
+#![allow(unused)]
 
 use anyhow::{Context, Result};
 use rumqttc::{AsyncClient, Event, MqttOptions, QoS, Packet};

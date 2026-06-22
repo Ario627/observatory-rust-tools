@@ -1,3 +1,6 @@
+#![allow(unused)]
+
+
 use anyhow::{Context, Result, bail};
 use reqwest::Client;
 use serde::{Deserialize, Serialize};
